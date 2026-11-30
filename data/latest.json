@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-11-30T02:59:45.273Z",
-  "generatedAtIST": "30/11/2026, 8:29:45 am",
-  "price": 60454,
-  "change24h": 1.90948,
-  "change7d": -0.56237,
-  "change30d": -21.80727,
-  "volume24h": 25210352178,
-  "marketCap": 1216062562525,
+  "generatedAt": "2026-11-30T12:57:52.141Z",
+  "generatedAtIST": "30/11/2026, 6:27:52 pm",
+  "price": 59678,
+  "change24h": 1.30158,
+  "change7d": -2.75249,
+  "change30d": -23.03091,
+  "volume24h": 25149632254,
+  "marketCap": 1200602752415,
   "btcDominance": null,
   "fearGreed": {
     "value": 19,
@@ -42,64 +42,64 @@
       {
         "name": "78.6% fib",
         "level": 62153,
-        "dist": -2.8101498660138255
+        "dist": -4.147002245383556
       },
       {
         "name": "Breakdown line",
         "level": 62000,
-        "dist": -2.5573163066132927
+        "dist": -3.8908810616977783
       },
       {
         "name": "Invalidation",
         "level": 61850,
-        "dist": -2.3091937671618092
+        "dist": -3.639532155903348
       },
       {
         "name": "July low",
         "level": 59200,
-        "dist": 2.074304429814404
+        "dist": 0.8009651797982507
       },
       {
         "name": "Recent swing low",
         "level": 55298,
-        "dist": 8.528798756079002
+        "dist": 7.3393880491973595
       },
       {
         "name": "90d floor",
         "level": 55298,
-        "dist": 8.528798756079002
+        "dist": 7.3393880491973595
       }
     ],
     "resistance": [
       {
         "name": "Pivot",
         "level": 60596,
-        "dist": -0.23544072076841197
+        "dist": -1.538813856585904
       },
       {
         "name": "Swing-high cluster",
         "level": 65350,
-        "dist": -8.09871968769643
+        "dist": -9.504339957773384
       },
       {
         "name": "61.8% fib / SMA30",
         "level": 67534,
-        "dist": -11.71175439176895
+        "dist": -13.164355373839609
       },
       {
         "name": "50% fib / SMA7",
         "level": 71314,
-        "dist": -17.964071856287426
+        "dist": -19.497972452159924
       },
       {
         "name": "38.2% fib",
         "level": 75094,
-        "dist": -24.2163893208059
+        "dist": -25.831589530480244
       },
       {
         "name": "Range top",
         "level": 87330,
-        "dist": -44.45694246865386
+        "dist": -46.33533295351721
       }
     ]
   },
