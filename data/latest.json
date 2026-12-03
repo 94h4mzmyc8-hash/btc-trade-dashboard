@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-02T17:01:35.336Z",
-  "generatedAtIST": "2/12/2026, 10:31:35 pm",
-  "price": 59722,
-  "change24h": -1.64789,
-  "change7d": 2.43541,
-  "change30d": -22.85711,
-  "volume24h": 25479422451,
-  "marketCap": 1201653107790,
+  "generatedAt": "2026-12-03T18:46:13.447Z",
+  "generatedAtIST": "4/12/2026, 12:16:13 am",
+  "price": 52182,
+  "change24h": -12.18006,
+  "change7d": -13.69584,
+  "change30d": -32.73155,
+  "volume24h": 96534930573,
+  "marketCap": 1049895401690,
   "btcDominance": null,
   "fearGreed": {
-    "value": 12,
+    "value": 13,
     "classification": "Extreme Fear",
     "prevValue": 12,
-    "updated": 1796169600000
+    "updated": 1796256000000
   },
   "onchain": {
     "funding": null,
@@ -42,72 +42,72 @@
       {
         "name": "78.6% fib",
         "level": 62153,
-        "dist": -4.070272261478179
+        "dist": -19.107830286305617
       },
       {
         "name": "Breakdown line",
         "level": 62000,
-        "dist": -3.814339774287532
+        "dist": -18.81491702119505
       },
       {
         "name": "Invalidation",
         "level": 61850,
-        "dist": -3.563176049027159
+        "dist": -18.52746157678893
       },
       {
         "name": "July low",
         "level": 59200,
-        "dist": 0.8740497639060982
+        "dist": -13.449082058947528
       },
       {
         "name": "Recent swing low",
         "level": 55298,
-        "dist": 7.4076554703459365
+        "dist": -5.971407765129738
       },
       {
         "name": "90d floor",
         "level": 55298,
-        "dist": 7.4076554703459365
+        "dist": -5.971407765129738
       }
     ],
     "resistance": [
       {
         "name": "Pivot",
         "level": 59766,
-        "dist": -0.07311655113134899
+        "dist": -14.533108479296816
       },
       {
         "name": "Swing-high cluster",
         "level": 65350,
-        "dist": -9.423662971769197
+        "dist": -25.234755279598332
       },
       {
         "name": "61.8% fib / SMA30",
         "level": 67534,
-        "dist": -13.08098188272329
+        "dist": -29.42053581694838
       },
       {
         "name": "50% fib / SMA7",
         "level": 71314,
-        "dist": -19.409932688121632
+        "dist": -36.66398374918554
       },
       {
         "name": "38.2% fib",
         "level": 75094,
-        "dist": -25.73888349351997
+        "dist": -43.90743168142271
       },
       {
         "name": "Range top",
         "level": 87330,
-        "dist": -46.2275208465892
+        "dist": -67.35655973324135
       }
     ]
   },
   "scenarios": {
-    "flushHold": 43,
-    "breakdown": 25,
-    "breakout": 19,
-    "grind": 14
+    "flushHold": 49,
+    "breakdown": 26,
+    "breakout": 17,
+    "grind": 8
   },
   "signals": [
     {
